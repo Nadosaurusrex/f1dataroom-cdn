@@ -1,0 +1,33 @@
+{
+  "post_key": "2026-r22-qualifying-result",
+  "language": "it",
+  "chart_video_url": "https://nadosaurusrex.github.io/f1dataroom-cdn/media/2026/2026-r22-qualifying-result/reel.mp4",
+  "max_duration_s": 20,
+  "script": [
+    {
+      "start_s": 0.0,
+      "text": "Russell in pole per 0,128 s su Antonelli.",
+      "say": "Russell in pole per centoventotto millesimi su Antonelli."
+    },
+    {
+      "start_s": 4.0,
+      "text": "Decide il settore 2: Russell guadagna 0,154 s.",
+      "say": "Decide il settore due: Russell guadagna centocinquantaquattro millesimi."
+    },
+    {
+      "start_s": 9.0,
+      "text": "Nel punto più lento Russell tiene 4 km/h in più.",
+      "say": "Nel punto più lento Russell tiene quattro chilometri orari in più."
+    },
+    {
+      "start_s": 14.0,
+      "text": "Salva i settori. Chi vince la gara?",
+      "say": "Salva i settori. Chi vince la gara?"
+    },
+    {
+      "start_s": 17.0,
+      "text": "Segui per ogni gara in dati.",
+      "say": "Segui per ogni gara in dati."
+    }
+  ]
+}

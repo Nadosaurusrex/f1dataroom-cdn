@@ -1,0 +1,33 @@
+{
+  "post_key": "2026-r22-race-result",
+  "language": "it",
+  "chart_video_url": "https://nadosaurusrex.github.io/f1dataroom-cdn/media/2026/2026-r22-race-result/reel.mp4",
+  "max_duration_s": 20,
+  "script": [
+    {
+      "start_s": 0.0,
+      "text": "Antonelli era 9,1 s dietro Russell.",
+      "say": "Antonelli era dietro nove secondi e uno."
+    },
+    {
+      "start_s": 3.5,
+      "text": "Poi recupera 8,5 s.",
+      "say": "Poi recupera otto e cinque."
+    },
+    {
+      "start_s": 6.0,
+      "text": "Russell fermo 10,3 s. Antonelli 2,3 s.",
+      "say": "Russell fermo dieci e tre. Antonelli due e tre."
+    },
+    {
+      "start_s": 10.2,
+      "text": "Più 22,8 s. Vince di 31,5 s.",
+      "say": "Più ventidue e otto. Vince di trentuno e cinque."
+    },
+    {
+      "start_s": 14.4,
+      "text": "Dove si è deciso? Segui per ogni gara in dati.",
+      "say": "Dove si è deciso? Segui per ogni gara in dati."
+    }
+  ]
+}

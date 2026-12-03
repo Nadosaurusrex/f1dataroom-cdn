@@ -1,38 +1,33 @@
 {
-  "post_key": "evergreen-2026-12-01",
+  "post_key": "evergreen-2026-12-03",
   "language": "it",
-  "chart_video_url": "https://nadosaurusrex.github.io/f1dataroom-cdn/media/2026/evergreen-2026-12-01/reel.mp4",
+  "chart_video_url": "https://nadosaurusrex.github.io/f1dataroom-cdn/media/2026/evergreen-2026-12-03/reel.mp4",
   "max_duration_s": 20,
   "script": [
     {
       "start_s": 0.0,
-      "text": "Antonelli: 10 vittorie a 20 anni.",
-      "say": "Antonelli: dieci vittorie a vent'anni."
+      "text": "Red Bull +226, McLaren +150 in 8 gare.",
+      "say": "Red Bull più duecentoventisei, McLaren più centocinquanta, in otto gare."
     },
     {
-      "start_s": 4.2,
-      "text": "Prima di lui: 4 piloti.",
-      "say": "Prima di lui, quattro piloti."
+      "start_s": 5.4,
+      "text": "Pari ad Austin, pari in Qatar: 456 a 456.",
+      "say": "Pari ad Austin, pari in Qatar: quattrocentocinquantasei a testa."
     },
     {
-      "start_s": 6.5,
-      "text": "3,9 anni meno di Verstappen.",
-      "say": "Tre virgola nove anni meno di Verstappen."
+      "start_s": 11.0,
+      "text": "Verstappen 171 punti, Norris 88.",
+      "say": "Verstappen centosettantuno punti, Norris ottantotto."
     },
     {
-      "start_s": 9.75,
-      "text": "Dalla prima fila: 9 su 12.",
-      "say": "Dalla prima fila: nove su dodici."
+      "start_s": 13.4,
+      "text": "4 vittorie in 8 gare.",
+      "say": "Quattro vittorie in otto gare."
     },
     {
-      "start_s": 12.5,
-      "text": "Dal resto: 1 su 10.",
-      "say": "Dal resto: una su dieci."
-    },
-    {
-      "start_s": 14.85,
-      "text": "Arriverà a 11? Segui: un grafico per ogni sessione.",
-      "say": "Arriverà a undici? Segui: un grafico per ogni sessione."
+      "start_s": 15.7,
+      "text": "Decide Abu Dhabi. Segui @f1dataroom.",
+      "say": "Decide Abu Dhabi. Segui effe uno dataroom."
     }
   ]
 }

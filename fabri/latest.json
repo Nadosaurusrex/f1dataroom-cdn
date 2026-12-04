@@ -1,33 +1,33 @@
 {
-  "post_key": "evergreen-2026-12-03",
+  "post_key": "2026-r23-practice-2-result",
   "language": "it",
-  "chart_video_url": "https://nadosaurusrex.github.io/f1dataroom-cdn/media/2026/evergreen-2026-12-03/reel.mp4",
+  "chart_video_url": "https://nadosaurusrex.github.io/f1dataroom-cdn/media/2026/2026-r23-practice-2-result/reel.mp4",
   "max_duration_s": 20,
   "script": [
     {
       "start_s": 0.0,
-      "text": "Red Bull +226, McLaren +150 in 8 gare.",
-      "say": "Red Bull più duecentoventisei, McLaren più centocinquanta, in otto gare."
+      "text": "Norris: 0,141 s su Verstappen in FP2.",
+      "say": "Norris batte Verstappen di centoquarantuno millesimi."
     },
     {
-      "start_s": 5.4,
-      "text": "Pari ad Austin, pari in Qatar: 456 a 456.",
-      "say": "Pari ad Austin, pari in Qatar: quattrocentocinquantasei a testa."
+      "start_s": 3.0,
+      "text": "Più veloce in ogni settore.",
+      "say": "Più veloce in ogni settore."
     },
     {
-      "start_s": 11.0,
-      "text": "Verstappen 171 punti, Norris 88.",
-      "say": "Verstappen centosettantuno punti, Norris ottantotto."
+      "start_s": 5.8,
+      "text": "Mercedes: il 90% del ritardo nei settori 2 e 3.",
+      "say": "Mercedes perde il novanta per cento nei settori due e tre."
     },
     {
-      "start_s": 13.4,
-      "text": "4 vittorie in 8 gare.",
-      "say": "Quattro vittorie in otto gare."
+      "start_s": 10.9,
+      "text": "Passo gara soft: VER e NOR a 0,069 s al giro.",
+      "say": "Sul passo gara, Verstappen e Norris quasi pari."
     },
     {
-      "start_s": 15.7,
-      "text": "Decide Abu Dhabi. Segui @f1dataroom.",
-      "say": "Decide Abu Dhabi. Segui effe uno dataroom."
+      "start_s": 15.0,
+      "text": "Domani le qualifiche. Segui @f1dataroom.",
+      "say": "Domani le qualifiche. Segui effe uno dataroom."
     }
   ]
 }

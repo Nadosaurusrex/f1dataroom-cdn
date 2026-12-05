@@ -1,33 +1,33 @@
 {
-  "post_key": "2026-r23-practice-2-result",
+  "post_key": "2026-r23-qualifying-result",
   "language": "it",
-  "chart_video_url": "https://nadosaurusrex.github.io/f1dataroom-cdn/media/2026/2026-r23-practice-2-result/reel.mp4",
+  "chart_video_url": "https://nadosaurusrex.github.io/f1dataroom-cdn/media/2026/2026-r23-qualifying-result/reel.mp4",
   "max_duration_s": 20,
   "script": [
     {
       "start_s": 0.0,
-      "text": "Norris: 0,141 s su Verstappen in FP2.",
-      "say": "Norris batte Verstappen di centoquarantuno millesimi."
+      "text": "Hadjar in pole per 0,117 s su Antonelli.",
+      "say": "Hadjar in pole per centodiciassette millesimi su Antonelli."
     },
     {
-      "start_s": 3.0,
-      "text": "Più veloce in ogni settore.",
-      "say": "Più veloce in ogni settore."
+      "start_s": 4.4,
+      "text": "Decide il settore 3: 0,111 s.",
+      "say": "Decide il settore tre: centoundici millesimi."
     },
     {
-      "start_s": 5.8,
-      "text": "Mercedes: il 90% del ritardo nei settori 2 e 3.",
-      "say": "Mercedes perde il novanta per cento nei settori due e tre."
+      "start_s": 8.2,
+      "text": "Prima pole in carriera, alla qualifica numero 44.",
+      "say": "Prima pole in carriera, alla qualifica numero quarantaquattro."
     },
     {
-      "start_s": 10.9,
-      "text": "Passo gara soft: VER e NOR a 0,069 s al giro.",
-      "say": "Sul passo gara, Verstappen e Norris quasi pari."
+      "start_s": 11.9,
+      "text": "Costruttori: Red Bull e McLaren a 456 punti.",
+      "say": "Terzo posto costruttori: pari punti con McLaren."
     },
     {
-      "start_s": 15.0,
-      "text": "Domani le qualifiche. Segui @f1dataroom.",
-      "say": "Domani le qualifiche. Segui effe uno dataroom."
+      "start_s": 15.2,
+      "text": "Domani la gara. Segui @f1dataroom.",
+      "say": "Domani la gara. Segui effe uno dataroom."
     }
   ]
 }

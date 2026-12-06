@@ -1,33 +1,38 @@
 {
-  "post_key": "2026-r23-qualifying-result",
+  "post_key": "2026-r23-race-result",
   "language": "it",
-  "chart_video_url": "https://nadosaurusrex.github.io/f1dataroom-cdn/media/2026/2026-r23-qualifying-result/reel.mp4",
+  "chart_video_url": "https://nadosaurusrex.github.io/f1dataroom-cdn/media/2026/2026-r23-race-result/reel.mp4",
   "max_duration_s": 20,
   "script": [
     {
       "start_s": 0.0,
-      "text": "Hadjar in pole per 0,117 s su Antonelli.",
-      "say": "Hadjar in pole per centodiciassette millesimi su Antonelli."
+      "text": "Verstappen vince di 1,7 s su Piastri, con una sosta in più.",
+      "say": "Verstappen vince su Piastri con una sosta in più."
     },
     {
       "start_s": 4.4,
-      "text": "Decide il settore 3: 0,111 s.",
-      "say": "Decide il settore tre: centoundici millesimi."
+      "text": "Al giro 35 è dietro di 8,2 s.",
+      "say": "Giro trentacinque: dietro di otto e due."
     },
     {
-      "start_s": 8.2,
-      "text": "Prima pole in carriera, alla qualifica numero 44.",
-      "say": "Prima pole in carriera, alla qualifica numero quarantaquattro."
+      "start_s": 7.6,
+      "text": "Con la soft nuova recupera 0,38 s al giro.",
+      "say": "Con la soft nuova, quattro decimi al giro."
     },
     {
-      "start_s": 11.9,
-      "text": "Costruttori: Red Bull e McLaren a 456 punti.",
-      "say": "Terzo posto costruttori: pari punti con McLaren."
+      "start_s": 11.3,
+      "text": "Sorpasso al giro 57.",
+      "say": "Sorpasso al giro cinquantasette."
     },
     {
-      "start_s": 15.2,
-      "text": "Domani la gara. Segui @f1dataroom.",
-      "say": "Domani la gara. Segui effe uno dataroom."
+      "start_s": 13.2,
+      "text": "McLaren terza tra i costruttori per 1 punto.",
+      "say": "McLaren terza nei costruttori per un punto."
+    },
+    {
+      "start_s": 16.5,
+      "text": "Segui: un grafico dopo ogni gara.",
+      "say": "Segui: un grafico dopo ogni gara."
     }
   ]
 }

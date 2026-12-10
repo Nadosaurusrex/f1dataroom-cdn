@@ -1,0 +1,33 @@
+{
+  "post_key": "evergreen-2026-12-10",
+  "language": "it",
+  "chart_video_url": "https://nadosaurusrex.github.io/f1dataroom-cdn/media/2026/evergreen-2026-12-10/reel-silent.mp4",
+  "max_duration_s": 21,
+  "script": [
+    {
+      "start_s": 0.0,
+      "text": "Lusail: il pit stop più caro, 27,2 secondi.",
+      "say": "Lusail: il pit stop più caro, ventisette secondi e due."
+    },
+    {
+      "start_s": 4.8,
+      "text": "Miami e Zandvoort: 8,6 secondi in meno.",
+      "say": "Miami e Zandvoort: otto secondi e sei in meno."
+    },
+    {
+      "start_s": 9.0,
+      "text": "Su 20 giri, a Lusail servono 1,36 s al giro.",
+      "say": "Su venti giri, a Lusail servono uno e trentasei al giro."
+    },
+    {
+      "start_s": 14.4,
+      "text": "A Miami 0,93.",
+      "say": "A Miami zero novantatré."
+    },
+    {
+      "start_s": 16.3,
+      "text": "Segui @f1dataroom: un grafico dopo ogni gara.",
+      "say": "Segui effe uno dataroom: un grafico dopo ogni gara."
+    }
+  ]
+}

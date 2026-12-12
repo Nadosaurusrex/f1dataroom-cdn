@@ -1,28 +1,33 @@
 {
-  "post_key": "evergreen-2026-12-10",
+  "post_key": "evergreen-2026-12-12",
   "language": "it",
-  "chart_video_url": "https://nadosaurusrex.github.io/f1dataroom-cdn/media/2026/evergreen-2026-12-10/reel-silent.mp4",
+  "chart_video_url": "https://nadosaurusrex.github.io/f1dataroom-cdn/media/2026/evergreen-2026-12-12/reel-silent.mp4",
   "max_duration_s": 21,
   "script": [
     {
       "start_s": 0.0,
-      "text": "Lusail: il pit stop più caro, 27,2 secondi.",
-      "say": "Lusail: il pit stop più caro, ventisette secondi e due."
+      "text": "Antonelli campione a 20 anni e 68 giorni.",
+      "say": "Antonelli campione a vent'anni e sessantotto giorni."
     },
     {
-      "start_s": 4.8,
-      "text": "Miami e Zandvoort: 8,6 secondi in meno.",
-      "say": "Miami e Zandvoort: otto secondi e sei in meno."
+      "start_s": 3.3,
+      "text": "Vettel nel 2010: 23 anni e 134 giorni.",
+      "say": "Vettel nel duemiladieci: ventitré anni e centotrentaquattro giorni."
     },
     {
-      "start_s": 9.0,
-      "text": "Su 20 giri, a Lusail servono 1,36 s al giro.",
-      "say": "Su venti giri, a Lusail servono uno e trentasei al giro."
+      "start_s": 7.2,
+      "text": "3 anni in meno.",
+      "say": "Tre anni in meno."
     },
     {
-      "start_s": 14.4,
-      "text": "A Miami 0,93.",
-      "say": "A Miami zero novantatré."
+      "start_s": 9.2,
+      "text": "Debutto a 18 anni, titolo alla 2ª stagione.",
+      "say": "Debutto a diciotto anni, titolo alla seconda stagione."
+    },
+    {
+      "start_s": 13.0,
+      "text": "Verstappen partito a 17: titolo alla 7ª stagione.",
+      "say": "Verstappen partito a diciassette: titolo alla settima."
     },
     {
       "start_s": 16.3,

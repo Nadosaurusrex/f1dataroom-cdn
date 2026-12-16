@@ -1,0 +1,33 @@
+{
+  "post_key": "evergreen-2026-12-16",
+  "language": "it",
+  "chart_video_url": "https://nadosaurusrex.github.io/f1dataroom-cdn/media/2026/evergreen-2026-12-16/reel-silent.mp4",
+  "max_duration_s": 18,
+  "script": [
+    {
+      "start_s": 0.0,
+      "text": "Hamilton 283 punti, Leclerc 262.",
+      "say": "Hamilton duecentottantatré punti, Leclerc duecentosessantadue."
+    },
+    {
+      "start_s": 3.5,
+      "text": "Gara 6: Hamilton passa davanti.",
+      "say": "Gara sei: Hamilton passa davanti."
+    },
+    {
+      "start_s": 6.4,
+      "text": "Leclerc: 3 ritiri, 0 punti. Hamilton 51.",
+      "say": "Leclerc ritirato tre volte: zero punti. Hamilton cinquantuno."
+    },
+    {
+      "start_s": 10.6,
+      "text": "Ma in gara Leclerc più veloce: 12 su 19.",
+      "say": "Ma in gara Leclerc più veloce: dodici su diciannove."
+    },
+    {
+      "start_s": 15.1,
+      "text": "Segui per ogni gara in dati.",
+      "say": "Segui per ogni gara in dati."
+    }
+  ]
+}

@@ -1,28 +1,28 @@
 {
-  "post_key": "evergreen-2026-12-16",
+  "post_key": "evergreen-2026-12-17",
   "language": "it",
-  "chart_video_url": "https://nadosaurusrex.github.io/f1dataroom-cdn/media/2026/evergreen-2026-12-16/reel-silent.mp4",
+  "chart_video_url": "https://nadosaurusrex.github.io/f1dataroom-cdn/media/2026/evergreen-2026-12-17/reel-silent.mp4",
   "max_duration_s": 18,
   "script": [
     {
       "start_s": 0.0,
-      "text": "Hamilton 283 punti, Leclerc 262.",
-      "say": "Hamilton duecentottantatré punti, Leclerc duecentosessantadue."
+      "text": "Ferrari 545 punti, Mercedes 736.",
+      "say": "Ferrari cinquecentoquarantacinque punti, Mercedes settecentotrentasei."
     },
     {
-      "start_s": 3.5,
-      "text": "Gara 6: Hamilton passa davanti.",
-      "say": "Gara sei: Hamilton passa davanti."
+      "start_s": 5.9,
+      "text": "Gara 13: Mercedes 35 punti in più.",
+      "say": "Gara tredici: Mercedes trentacinque punti in più."
     },
     {
-      "start_s": 6.4,
-      "text": "Leclerc: 3 ritiri, 0 punti. Hamilton 51.",
-      "say": "Leclerc ritirato tre volte: zero punti. Hamilton cinquantuno."
+      "start_s": 8.7,
+      "text": "Mercedes più veloce in gara: 15 su 22.",
+      "say": "Mercedes più veloce in gara: quindici su ventidue."
     },
     {
-      "start_s": 10.6,
-      "text": "Ma in gara Leclerc più veloce: 12 su 19.",
-      "say": "Ma in gara Leclerc più veloce: dodici su diciannove."
+      "start_s": 12.3,
+      "text": "Lì, 222 punti in più.",
+      "say": "Duecentoventidue punti in più."
     },
     {
       "start_s": 15.1,

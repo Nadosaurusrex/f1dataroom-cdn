@@ -1,0 +1,33 @@
+{
+  "post_key": "evergreen-2026-12-19",
+  "language": "it",
+  "chart_video_url": "https://nadosaurusrex.github.io/f1dataroom-cdn/media/2026/evergreen-2026-12-19/reel-silent.mp4",
+  "max_duration_s": 18,
+  "script": [
+    {
+      "start_s": 0.0,
+      "text": "Antonelli 442 punti, Verstappen 341.",
+      "say": "Antonelli quattrocentoquarantadue punti, Verstappen trecentoquarantuno."
+    },
+    {
+      "start_s": 6.2,
+      "text": "Gara 14: Antonelli avanti di 147, il massimo.",
+      "say": "Gara quattordici: Antonelli avanti di centoquarantasette, il massimo."
+    },
+    {
+      "start_s": 10.6,
+      "text": "Verstappen poi +46: tardi.",
+      "say": "Verstappen poi più quarantasei: tardi."
+    },
+    {
+      "start_s": 12.6,
+      "text": "Pesano i suoi 4 ritiri.",
+      "say": "Pesano i suoi quattro ritiri."
+    },
+    {
+      "start_s": 15.1,
+      "text": "Segui per ogni gara in dati.",
+      "say": "Segui per ogni gara in dati."
+    }
+  ]
+}

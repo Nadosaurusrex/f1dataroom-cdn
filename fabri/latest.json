@@ -1,28 +1,28 @@
 {
-  "post_key": "evergreen-2026-12-23",
+  "post_key": "evergreen-2026-12-24",
   "language": "it",
-  "chart_video_url": "https://raw.githubusercontent.com/Nadosaurusrex/f1dataroom-cdn/main/media/2026/evergreen-2026-12-23/reel-silent.mp4",
+  "chart_video_url": "https://raw.githubusercontent.com/Nadosaurusrex/f1dataroom-cdn/main/media/2026/evergreen-2026-12-24/reel-silent.mp4",
   "max_duration_s": 18,
   "script": [
     {
       "start_s": 0.0,
-      "text": "Ferrari 545 punti, Mercedes 736.",
-      "say": "Ferrari cinquecentoquarantacinque punti, Mercedes settecentotrentasei."
+      "text": "Antonelli, primo italiano campione dal 1953.",
+      "say": "Antonelli, primo italiano campione dal millenovecentocinquantatré."
     },
     {
-      "start_s": 5.9,
-      "text": "Gara 13: Mercedes 35 punti in più.",
-      "say": "Gara tredici: Mercedes trentacinque punti in più."
+      "start_s": 6.2,
+      "text": "Gara 14, Madrid: Antonelli +147, il massimo.",
+      "say": "Madrid: Antonelli più centoquarantasette, il massimo."
     },
     {
-      "start_s": 8.7,
-      "text": "Mercedes più veloce in gara: 15 su 22.",
-      "say": "Mercedes più veloce in gara: quindici su ventidue."
+      "start_s": 10.3,
+      "text": "Poi Verstappen +46, 5 vittorie.",
+      "say": "Poi Verstappen più quarantasei, cinque vittorie."
     },
     {
-      "start_s": 12.3,
-      "text": "Lì, 222 punti in più.",
-      "say": "Duecentoventidue punti in più."
+      "start_s": 13.1,
+      "text": "Prima, però, 4 ritiri.",
+      "say": "Prima, però, quattro ritiri."
     },
     {
       "start_s": 15.1,

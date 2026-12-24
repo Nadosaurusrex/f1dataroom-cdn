@@ -1,0 +1,33 @@
+{
+  "post_key": "evergreen-2026-12-24",
+  "language": "it",
+  "chart_video_url": "https://raw.githubusercontent.com/Nadosaurusrex/f1dataroom-cdn/main/media/2026/evergreen-2026-12-24/reel-silent.mp4",
+  "max_duration_s": 18,
+  "script": [
+    {
+      "start_s": 0.0,
+      "text": "Antonelli, primo italiano campione dal 1953.",
+      "say": "Antonelli, primo italiano campione dal millenovecentocinquantatré."
+    },
+    {
+      "start_s": 6.2,
+      "text": "Gara 14, Madrid: Antonelli +147, il massimo.",
+      "say": "Madrid: Antonelli più centoquarantasette, il massimo."
+    },
+    {
+      "start_s": 10.3,
+      "text": "Poi Verstappen +46, 5 vittorie.",
+      "say": "Poi Verstappen più quarantasei, cinque vittorie."
+    },
+    {
+      "start_s": 13.1,
+      "text": "Prima, però, 4 ritiri.",
+      "say": "Prima, però, quattro ritiri."
+    },
+    {
+      "start_s": 15.1,
+      "text": "Segui per ogni gara in dati.",
+      "say": "Segui per ogni gara in dati."
+    }
+  ]
+}

@@ -1,28 +1,28 @@
 {
-  "post_key": "evergreen-2026-12-24",
+  "post_key": "evergreen-2026-12-25",
   "language": "it",
-  "chart_video_url": "https://raw.githubusercontent.com/Nadosaurusrex/f1dataroom-cdn/main/media/2026/evergreen-2026-12-24/reel-silent.mp4",
+  "chart_video_url": "https://raw.githubusercontent.com/Nadosaurusrex/f1dataroom-cdn/main/media/2026/evergreen-2026-12-25/reel-silent.mp4",
   "max_duration_s": 18,
   "script": [
     {
       "start_s": 0.0,
-      "text": "Antonelli, primo italiano campione dal 1953.",
-      "say": "Antonelli, primo italiano campione dal millenovecentocinquantatré."
+      "text": "Hamilton quinto per un punto, dietro Norris.",
+      "say": "Hamilton quinto per un punto, dietro Norris."
     },
     {
-      "start_s": 6.2,
-      "text": "Gara 14, Madrid: Antonelli +147, il massimo.",
-      "say": "Madrid: Antonelli più centoquarantasette, il massimo."
+      "start_s": 4.8,
+      "text": "Gara 10, Belgio: Hamilton +56. Norris, 3 gare a zero punti.",
+      "say": "Belgio: Hamilton più cinquantasei. Norris, tre gare a zero."
     },
     {
-      "start_s": 10.3,
-      "text": "Poi Verstappen +46, 5 vittorie.",
-      "say": "Poi Verstappen più quarantasei, cinque vittorie."
+      "start_s": 9.6,
+      "text": "Poi Norris +57, 3 vittorie.",
+      "say": "Poi Norris più cinquantasette, tre vittorie."
     },
     {
-      "start_s": 13.1,
-      "text": "Prima, però, 4 ritiri.",
-      "say": "Prima, però, quattro ritiri."
+      "start_s": 12.6,
+      "text": "Nelle Sprint Norris +6.",
+      "say": "Nelle Sprint, Norris più sei."
     },
     {
       "start_s": 15.1,
